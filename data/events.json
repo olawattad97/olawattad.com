@@ -1,0 +1,556 @@
+{
+ "_readme": "Academic events. One record per event; photos come from Pictures_Linkdin/ (originals untouched). Add a photo with its alt text and caption to 'photos' to publish it; 'hold_photos' and hold:true are never published. Run: python3 tools/build_events.py && python3 tools/build.py",
+ "events": [
+  {
+   "id": "isiems20-nashville",
+   "title": "ISIEMS 20, Nashville",
+   "date": "2026-11-30",
+   "date_label": "Nov 30 – Dec 4, 2026",
+   "cats": [
+    "conferences"
+   ],
+   "location": "Nashville, Tennessee, USA",
+   "description": "Oral presentation on the energy partitioning and damage-mitigation efficiency of uniform and graded aluminum foam sacrificial claddings under blast loading.",
+   "talk": "isiems20-2026",
+   "pub": "isiems20-2026",
+   "highlight": true,
+   "photos": [
+    {
+     "src": "2026-11 – ISIEMS 2026 Nashville/ISIEMS-2026-02.jpg",
+     "alt": "Ola Wattad presenting at a lectern beside a projected slide on aluminum foams",
+     "caption": "Presenting at ISIEMS 20, Nashville.",
+     "file": "assets/events/isiems20-nashville/isiems20-nashville-1.webp",
+     "thumb": "assets/events/isiems20-nashville/isiems20-nashville-1-thumb.webp",
+     "w": 800,
+     "h": 716,
+     "tw": 560,
+     "th": 501
+    }
+   ]
+  },
+  {
+   "id": "mechmat-2026",
+   "title": "Mechanics of Materials publication",
+   "date": "2026-09",
+   "date_label": "2026",
+   "cats": [
+    "publications",
+    "research"
+   ],
+   "description": "Journal article on the relationship between the energy absorption of aluminum foams performing as sacrificial claddings and structural damage mitigation.",
+   "pub": "mechmat-2026",
+   "photos": []
+  },
+  {
+   "id": "fib-lisbon",
+   "title": "7th fib Congress, Lisbon",
+   "date": "2026-06-15",
+   "date_label": "June 15–19, 2026",
+   "cats": [
+    "conferences",
+    "research"
+   ],
+   "location": "Lisbon, Portugal",
+   "description": "Oral presentation of the experimental evaluation of UHPC beams and the influence of steel fibers on structural performance and cracking behavior.",
+   "talk": "fib-2026",
+   "pub": "fib-2026",
+   "highlight": true,
+   "photos": [
+    {
+     "src": "2026-06 – 7th fib Congress Lisbon/Photo-01.jpg",
+     "alt": "Ola Wattad speaking at the podium next to a projected title slide on UHPC beams and steel fibers",
+     "caption": "Presenting UHPC beam experiments at the 7th fib Congress, Lisbon.",
+     "file": "assets/events/fib-lisbon/fib-lisbon-1.webp",
+     "thumb": "assets/events/fib-lisbon/fib-lisbon-1-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    }
+   ]
+  },
+  {
+   "id": "ijie-2026",
+   "title": "International Journal of Impact Engineering publication",
+   "date": "2026-06",
+   "date_label": "Jun 2026",
+   "cats": [
+    "publications"
+   ],
+   "description": "Journal article presenting a simplified decoupled methodology for predicting the blast response of foam-cladded structures.",
+   "pub": "ijie-2026",
+   "photos": []
+  },
+  {
+   "id": "jem-2026",
+   "title": "Journal of Engineering Mechanics publication",
+   "date": "2026-04",
+   "date_label": "Apr 2026",
+   "cats": [
+    "publications"
+   ],
+   "description": "Journal article on pressure–impulse diagram analysis of aluminum foam cladding across a wide load spectrum.",
+   "pub": "jem-2026",
+   "photos": []
+  },
+  {
+   "id": "mabs27-colmar",
+   "title": "MABS27, Colmar",
+   "date": "2025-10-05",
+   "date_label": "Oct 5–10, 2025",
+   "cats": [
+    "conferences"
+   ],
+   "location": "Colmar, France",
+   "description": "Oral presentation of a simplified decoupled methodology for predicting the blast response of foam-cladded structures.",
+   "talk": "mabs27-2025",
+   "pub": "mabs27-2025",
+   "highlight": true,
+   "photos": [
+    {
+     "src": "2025-10 – MABS27 Colmar/Photo-01.jpg",
+     "alt": "Ola Wattad presenting at a clear lectern in front of the MABS27 conference banner",
+     "caption": "Presenting at MABS27, Colmar.",
+     "file": "assets/events/mabs27-colmar/mabs27-colmar-1.webp",
+     "thumb": "assets/events/mabs27-colmar/mabs27-colmar-1-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    }
+   ]
+  },
+  {
+   "id": "shalon-grant",
+   "title": "Prof. Rachel Shalon Research Grant",
+   "date": "2025-02",
+   "date_label": "2025",
+   "cats": [
+    "awards"
+   ],
+   "description": "Awarded by the Faculty of Civil and Environmental Engineering, Technion, for research in materials, performance and construction technology.",
+   "award": "Prof. Rachel Shalon Research Grant",
+   "photos": [],
+   "hold_photos": [
+    "2025-02 – Rachel Shalon Research Award/Photo-01.jpg"
+   ]
+  },
+  {
+   "id": "isiems19-bonn",
+   "title": "ISIEMS 19, Bonn",
+   "date": "2024-12-09",
+   "date_label": "Dec 9–13, 2024",
+   "cats": [
+    "conferences",
+    "research"
+   ],
+   "location": "Bonn, Germany",
+   "description": "Oral presentation on a heat map-based evaluation of aluminum foam cladding performance for structural damage mitigation over a wide load spectrum.",
+   "talk": "isiems19-2024",
+   "pub": "isiems19-2024",
+   "photos": [
+    {
+     "src": "2024-12 – ISIEMS19 Bonn/Photo-01.jpg",
+     "alt": "Ola Wattad presenting a heat-map slide at a lectern in a conference room",
+     "caption": "Presenting at ISIEMS 19, Bonn.",
+     "file": "assets/events/isiems19-bonn/isiems19-bonn-1.webp",
+     "thumb": "assets/events/isiems19-bonn/isiems19-bonn-1-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    }
+   ]
+  },
+  {
+   "id": "protect-singapore",
+   "title": "PROTECT 2024, Singapore",
+   "date": "2024-08-13",
+   "date_label": "Aug 13–16, 2024",
+   "cats": [
+    "conferences"
+   ],
+   "location": "Singapore",
+   "description": "Oral presentation on the performance of aluminum foam-cladded structures across a broad blast load spectrum, using pressure–impulse diagram analysis.",
+   "talk": "protect-2024",
+   "pub": "protect-2024",
+   "photos": [
+    {
+     "src": "2024-08 – PROTECT2024 Singapore/Photo-02.jpg",
+     "alt": "Ola Wattad presenting next to a projected slide on aluminum foam properties",
+     "caption": "Presenting at PROTECT 2024, Singapore.",
+     "file": "assets/events/protect-singapore/protect-singapore-1.webp",
+     "thumb": "assets/events/protect-singapore/protect-singapore-1-thumb.webp",
+     "w": 800,
+     "h": 450,
+     "tw": 560,
+     "th": 315
+    },
+    {
+     "src": "2024-08 – PROTECT2024 Singapore/Photo-01.jpg",
+     "alt": "Ola Wattad speaking with a microphone in a conference room",
+     "caption": "Discussing the research at PROTECT 2024.",
+     "file": "assets/events/protect-singapore/protect-singapore-2.webp",
+     "thumb": "assets/events/protect-singapore/protect-singapore-2-thumb.webp",
+     "w": 800,
+     "h": 534,
+     "tw": 560,
+     "th": 374
+    }
+   ]
+  },
+  {
+   "id": "jobe-2024",
+   "title": "Journal of Building Engineering publication",
+   "date": "2024-05",
+   "date_label": "2024",
+   "cats": [
+    "publications"
+   ],
+   "description": "Journal article on modeling non-uniform aluminum foams as sacrificial layers for blast mitigation of protected structures.",
+   "pub": "jobe-2024",
+   "photos": []
+  },
+  {
+   "id": "engstruct-2024",
+   "title": "Engineering Structures publication",
+   "date": "2024-04",
+   "date_label": "2024",
+   "cats": [
+    "publications"
+   ],
+   "description": "First journal article, on the efficiency of uniform aluminum foam as an energy-absorbing sacrificial cladding for structural blast mitigation.",
+   "pub": "engstruct-2024",
+   "photos": []
+  },
+  {
+   "id": "candidacy-exam",
+   "title": "PhD candidacy exam",
+   "date": "2024-03",
+   "date_label": "Mar 2024",
+   "cats": [
+    "milestones"
+   ],
+   "description": "Doctoral candidacy examination at the Technion.",
+   "photos": [],
+   "hold_photos": [
+    "2024-03 – PhD candidacy exam/Photo-01.jpg"
+   ],
+   "verify": true
+  },
+  {
+   "id": "phd-seminar",
+   "title": "First PhD seminar",
+   "date": "2024-02",
+   "date_label": "Feb 2024",
+   "cats": [
+    "milestones",
+    "research"
+   ],
+   "location": "Technion, Haifa",
+   "description": "First doctoral seminar on advanced modeling of aluminum foam performing as a sacrificial layer for protected structures.",
+   "verify": true,
+   "photos": [
+    {
+     "src": "2024-02 – First PhD seminar/Photo-03.jpg",
+     "alt": "Ola Wattad presenting in a seminar room next to a projection screen",
+     "caption": "Presenting at the first PhD seminar.",
+     "file": "assets/events/phd-seminar/phd-seminar-1.webp",
+     "thumb": "assets/events/phd-seminar/phd-seminar-1-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    },
+    {
+     "src": "2024-02 – First PhD seminar/Photo-01.jpg",
+     "alt": "Ola Wattad presenting a slide to an audience seen from behind in a seminar room",
+     "caption": "The first PhD seminar, Technion.",
+     "file": "assets/events/phd-seminar/phd-seminar-2.webp",
+     "thumb": "assets/events/phd-seminar/phd-seminar-2-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    }
+   ],
+   "edu": "phd"
+  },
+  {
+   "id": "ariane-scholarship",
+   "title": "Ariane de Rothschild doctoral scholarship",
+   "date": "2023-11",
+   "date_label": "2023–2024",
+   "cats": [
+    "awards",
+    "milestones"
+   ],
+   "description": "Awarded a scholarship from the Ariane de Rothschild Women Doctoral Program of the Edmond de Rothschild Foundation.",
+   "award": "Ariane de Rothschild Women Doctoral Program",
+   "photos": [],
+   "hold_photos": [
+    "2023-11 – Ariane de Rothschild doctoral scholarship/Photo-01.jpg"
+   ],
+   "verify": true
+  },
+  {
+   "id": "msc-graduation",
+   "title": "MSc graduation",
+   "date": "2023-06",
+   "date_label": "Jun 2023",
+   "cats": [
+    "milestones"
+   ],
+   "location": "Technion, Haifa",
+   "description": "Graduated with the Master of Science degree in structural engineering from the Faculty of Civil and Environmental Engineering.",
+   "edu": "msc",
+   "photos": [
+    {
+     "src": "2023-06 – MSc graduation/Photo-01.jpg",
+     "alt": "Ola Wattad in graduation gown holding her MSc diploma",
+     "caption": "MSc graduation, Technion.",
+     "fit": "contain",
+     "file": "assets/events/msc-graduation/msc-graduation-1.webp",
+     "thumb": "assets/events/msc-graduation/msc-graduation-1-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    },
+    {
+     "src": "2023-06 – MSc graduation/Photo-05.jpg",
+     "alt": "Ola Wattad in graduation gown holding flowers on the ceremony stage",
+     "caption": "On the ceremony stage.",
+     "fit": "contain",
+     "file": "assets/events/msc-graduation/msc-graduation-2.webp",
+     "thumb": "assets/events/msc-graduation/msc-graduation-2-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    },
+    {
+     "src": "2023-06 – MSc graduation/Photo-02.jpg",
+     "alt": "Master of Science diploma and graduation cap laid on a table",
+     "caption": "The MSc diploma and cap.",
+     "fit": "contain",
+     "file": "assets/events/msc-graduation/msc-graduation-3.webp",
+     "thumb": "assets/events/msc-graduation/msc-graduation-3-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    }
+   ]
+  },
+  {
+   "id": "icps6-auburn",
+   "title": "ICPS6, Auburn",
+   "date": "2023-05-14",
+   "date_label": "May 2023",
+   "cats": [
+    "conferences"
+   ],
+   "location": "Auburn, Alabama, USA",
+   "description": "Oral presentation on the dynamic behavior of structures with an energy-absorption protection layer under blast loads.",
+   "talk": "icps6-2023",
+   "pub": "icps6-2023",
+   "photos": [
+    {
+     "src": "2023-05 – ICPS6 Auburn/Photo-04.jpg",
+     "alt": "Ola Wattad presenting at the front of a classroom with a projected slide",
+     "caption": "Presenting at ICPS6, Auburn.",
+     "file": "assets/events/icps6-auburn/icps6-auburn-1.webp",
+     "thumb": "assets/events/icps6-auburn/icps6-auburn-1-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    },
+    {
+     "src": "2023-05 – ICPS6 Auburn/Photo-09.jpg",
+     "alt": "Ola Wattad presenting in a conference room with a projected ELSL slide",
+     "caption": "Presentation session at ICPS6.",
+     "file": "assets/events/icps6-auburn/icps6-auburn-2.webp",
+     "thumb": "assets/events/icps6-auburn/icps6-auburn-2-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    },
+    {
+     "src": "2023-05 – ICPS6 Auburn/Photo-12.jpg",
+     "alt": "Ola Wattad standing outside the Brown-Kopel Engineering Student Achievement Center",
+     "caption": "At the conference venue, Auburn University.",
+     "fit": "contain",
+     "file": "assets/events/icps6-auburn/icps6-auburn-3.webp",
+     "thumb": "assets/events/icps6-auburn/icps6-auburn-3-thumb.webp",
+     "w": 800,
+     "h": 599,
+     "tw": 560,
+     "th": 419
+    },
+    {
+     "src": "2023-05 – ICPS6 Auburn/Photo-13.jpg",
+     "alt": "A conference room with a closing Thank You slide projected",
+     "caption": "Closing slide of the presentation.",
+     "file": "assets/events/icps6-auburn/icps6-auburn-4.webp",
+     "thumb": "assets/events/icps6-auburn/icps6-auburn-4-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    }
+   ]
+  },
+  {
+   "id": "iscm51-haifa",
+   "title": "ISCM-51, Haifa",
+   "date": "2023-03-23",
+   "date_label": "Mar 23, 2023",
+   "cats": [
+    "conferences"
+   ],
+   "location": "Haifa, Israel",
+   "description": "Presentation on approaches for modeling the coupling between the compaction of aluminum foams and protective structures under blast loads.",
+   "talk": "iscm51-2023",
+   "pub": "iscm51-2023",
+   "photos": [
+    {
+     "src": "2023-03 – ISCM51 presentation/Photo-02.jpg",
+     "alt": "Ola Wattad presenting beside a projected slide on sacrificial layers",
+     "caption": "Presenting at ISCM-51.",
+     "file": "assets/events/iscm51-haifa/iscm51-haifa-1.webp",
+     "thumb": "assets/events/iscm51-haifa/iscm51-haifa-1-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    },
+    {
+     "src": "2023-03 – ISCM51 presentation/Photo-01.jpg",
+     "alt": "Ola Wattad presenting at the front of a lecture hall with the title slide projected",
+     "caption": "The title slide of the ISCM-51 presentation.",
+     "file": "assets/events/iscm51-haifa/iscm51-haifa-2.webp",
+     "thumb": "assets/events/iscm51-haifa/iscm51-haifa-2-thumb.webp",
+     "w": 800,
+     "h": 599,
+     "tw": 560,
+     "th": 419
+    }
+   ]
+  },
+  {
+   "id": "msc-seminar",
+   "title": "MSc seminar",
+   "date": "2023-02-05",
+   "date_label": "Feb 2023",
+   "cats": [
+    "milestones"
+   ],
+   "location": "Technion, Haifa",
+   "description": "MSc seminar on the dynamic behavior of structures with an energy-absorption protection layer under blast loads.",
+   "photos": [
+    {
+     "src": "2023-02 – Masters seminar/Photo-02.jpg",
+     "alt": "Ola Wattad standing in front of the projected MSc seminar title slide",
+     "caption": "The MSc seminar, Technion.",
+     "file": "assets/events/msc-seminar/msc-seminar-1.webp",
+     "thumb": "assets/events/msc-seminar/msc-seminar-1-thumb.webp",
+     "w": 800,
+     "h": 600,
+     "tw": 560,
+     "th": 420
+    }
+   ]
+  },
+  {
+   "id": "faculty-research-day",
+   "title": "Faculty research day",
+   "date": "2022-12",
+   "date_label": "Dec 2022",
+   "cats": [
+    "research",
+    "milestones"
+   ],
+   "location": "Technion, Haifa",
+   "description": "Research poster presentation at the faculty research day.",
+   "verify": true,
+   "photos": [
+    {
+     "src": "2022-12 – Faculty research day/Photo-01.jpg",
+     "alt": "Ola Wattad standing next to her research poster",
+     "caption": "Next to the research poster.",
+     "fit": "contain",
+     "file": "assets/events/faculty-research-day/faculty-research-day-1.webp",
+     "thumb": "assets/events/faculty-research-day/faculty-research-day-1-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    },
+    {
+     "src": "2022-12 – Faculty research day/Photo-03.jpg",
+     "alt": "Research poster on an easel in a hallway",
+     "caption": "The research poster.",
+     "fit": "contain",
+     "file": "assets/events/faculty-research-day/faculty-research-day-2.webp",
+     "thumb": "assets/events/faculty-research-day/faculty-research-day-2-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    },
+    {
+     "src": "2022-12 – Faculty research day/Photo-04.jpg",
+     "alt": "Ola Wattad standing beside the poster on its easel",
+     "caption": "Poster session.",
+     "fit": "contain",
+     "file": "assets/events/faculty-research-day/faculty-research-day-3.webp",
+     "thumb": "assets/events/faculty-research-day/faculty-research-day-3-thumb.webp",
+     "w": 480,
+     "h": 640,
+     "tw": 480,
+     "th": 640
+    }
+   ]
+  },
+  {
+   "id": "ariane-scholars-event",
+   "title": "Ariane de Rothschild scholars event",
+   "date": "2024-07",
+   "date_label": "Jul 2024",
+   "cats": [
+    "awards"
+   ],
+   "hold": true,
+   "description": "Event for the scholars of the Ariane de Rothschild Women Doctoral Program.",
+   "photos": [],
+   "hold_photos": [
+    "2024-07 – Ariane de Rothschild scholars event/Photo-01.jpg",
+    "2024-07 – Ariane de Rothschild scholars event/Photo-02.jpg",
+    "2024-07 – Ariane de Rothschild scholars event/Photo-03.jpg",
+    "2024-07 – Ariane de Rothschild scholars event/Photo-04.jpg",
+    "2024-07 – Ariane de Rothschild scholars event/Photo-05.jpg"
+   ]
+  },
+  {
+   "id": "3d-concrete",
+   "title": "3D-printed concrete research",
+   "date": "2024-09",
+   "date_label": "Sep 2024",
+   "cats": [
+    "research"
+   ],
+   "hold": true,
+   "description": "",
+   "photos": [],
+   "hold_photos": [
+    "2024-09 – 3D printed concrete research/Photo-01.jpg",
+    "2024-09 – 3D printed concrete research/Photo-02.jpg",
+    "2024-09 – 3D printed concrete research/Photo-03.jpg"
+   ],
+   "verify": true
+  }
+ ]
+}

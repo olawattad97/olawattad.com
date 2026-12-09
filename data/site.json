@@ -1,0 +1,462 @@
+{
+  "_readme": "Single source of truth for the content that changes over time. Edit this file, then run: python3 tools/build.py  (see README.md). Every entry marked 'verified' was checked against the CV and, where noted, Crossref or the conference's official site.",
+  "site": {
+    "url": "https://olawattad.com/",
+    "name": "Ola Wattad",
+    "title": "Ola Wattad — Structural Engineering Researcher, Technion",
+    "description": "PhD candidate in structural engineering at the Technion. Research on blast and impact, protective structures and aluminum foam sacrificial claddings.",
+    "og_image": "assets/portrait-hero.jpg",
+    "og_image_width": 1254,
+    "og_image_height": 1254,
+    "lastmod": "2026-12-09"
+  },
+  "profile": {
+    "email": "olawattad@campus.technion.ac.il",
+    "job_title": "PhD Candidate in Structural Engineering",
+    "affiliation": "Technion – Israel Institute of Technology",
+    "affiliation_url": "https://www.technion.ac.il/en/",
+    "scholar": "https://scholar.google.com/citations?hl=en&user=0oDMNGoAAAAJ",
+    "linkedin": "https://www.linkedin.com/in/ola-wattad-5b9873150",
+    "researchgate": "https://www.researchgate.net/profile/Ola-Wattad",
+    "orcid": "0009-0000-3442-6649",
+    "knows_about": [
+      "Structural engineering",
+      "Structural dynamics",
+      "Blast and impact engineering",
+      "Protective structures",
+      "Aluminum foam sacrificial claddings",
+      "Pressure–impulse diagrams",
+      "Structural mechanics",
+      "Ultra-high-performance concrete"
+    ]
+  },
+  "cv": {
+    "file": "assets/cv/Ola-Wattad-CV.pdf",
+    "label": "Academic CV (PDF)",
+    "updated": "December 2026",
+    "download_name": "Ola-Wattad-CV.pdf"
+  },
+  "research": {
+    "motivation": "Why metallic foams",
+    "uniform": "Uniform foam efficiency",
+    "nonuniform": "Non-uniform foam claddings",
+    "coupled": "Coupled foam–structure response",
+    "pi": "P–I diagrams and heat maps",
+    "decoupled": "Simplified decoupled methodology",
+    "energy": "Energy absorption and damage mitigation",
+    "uhpc": "UHPC beams with steel fibers"
+  },
+  "publications": [
+    {
+      "id": "mechmat-2026",
+      "type": "journal",
+      "status": "published",
+      "year": 2026,
+      "title": "Investigating the relationship between the energy absorption of aluminum foams performing as sacrificial claddings and structural damage mitigation",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Mechanics of Materials",
+      "volume": "223",
+      "article": "105835",
+      "doi": "10.1016/j.mechmat.2026.105835",
+      "open_access": true,
+      "related": [
+        "energy"
+      ],
+      "q1": true
+    },
+    {
+      "id": "ijie-2026",
+      "type": "journal",
+      "status": "published",
+      "year": 2026,
+      "title": "A simplified decoupled methodology for predicting the blast response of foam-cladded structures",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "International Journal of Impact Engineering",
+      "volume": "212",
+      "article": "105666",
+      "doi": "10.1016/j.ijimpeng.2026.105666",
+      "open_access": true,
+      "related": [
+        "decoupled"
+      ],
+      "q1": true
+    },
+    {
+      "id": "jem-2026",
+      "type": "journal",
+      "status": "published",
+      "year": 2026,
+      "title": "Evaluating the performance of aluminum foam cladding for mitigating structural damage across a wide load spectrum: pressure–impulse diagram analysis",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Journal of Engineering Mechanics",
+      "publisher_note": "ASCE",
+      "volume": "152",
+      "issue": "4",
+      "article": "04026009",
+      "doi": "10.1061/JENMDT.EMENG-8316",
+      "open_access": false,
+      "related": [
+        "pi"
+      ],
+      "q1": true
+    },
+    {
+      "id": "jobe-2024",
+      "type": "journal",
+      "status": "published",
+      "year": 2024,
+      "title": "Modeling non-uniform aluminum foams as sacrificial layers for blast mitigation of protected structures — A theoretical approach",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Journal of Building Engineering",
+      "volume": "91",
+      "article": "109527",
+      "doi": "10.1016/j.jobe.2024.109527",
+      "open_access": false,
+      "related": [
+        "nonuniform",
+        "coupled"
+      ],
+      "q1": true
+    },
+    {
+      "id": "engstruct-2024",
+      "type": "journal",
+      "status": "published",
+      "year": 2024,
+      "title": "On the efficiency of uniform aluminum foam as energy-absorbing sacrificial cladding for structural blast mitigation",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Engineering Structures",
+      "volume": "308",
+      "article": "118047",
+      "doi": "10.1016/j.engstruct.2024.118047",
+      "open_access": false,
+      "related": [
+        "motivation",
+        "uniform",
+        "coupled"
+      ],
+      "q1": true
+    },
+    {
+      "id": "pi-design-inpress",
+      "type": "journal",
+      "status": "in press",
+      "year": "In press",
+      "title": "Simplified, quick and fast-running blast-resistant design of a simply supported element based on P–I diagrams",
+      "authors": [
+        "Hezi Y. Grisaro",
+        "Eyal Eytam",
+        "Ola Wattad",
+        "Ran Eckl"
+      ],
+      "venue": "",
+      "doi": "",
+      "related": [
+        "pi"
+      ],
+      "_flag": "Journal name is not in the CV. Add it to 'venue' when you have it."
+    },
+    {
+      "id": "uhpc-revision",
+      "type": "journal",
+      "status": "under revision",
+      "year": "Under revision",
+      "title": "Experimental evaluation of UHPC beams: influence of steel fibers, aggregate size and steel reinforcement on structural performance and cracking behavior",
+      "authors": [
+        "Ola Wattad",
+        "Alex Brodsky",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "",
+      "doi": "",
+      "related": [
+        "uhpc"
+      ]
+    },
+    {
+      "id": "crc-2026",
+      "type": "chapter",
+      "status": "published",
+      "year": 2026,
+      "title": "Sacrificial Claddings for Blast Protection",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Fundamentals of Explosive Ordnance",
+      "publisher": "CRC Press / Taylor & Francis",
+      "pages": "435–458",
+      "doi": "10.1201/9781003529217-14",
+      "open_access": false,
+      "related": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "isiems20-2026",
+      "type": "conference",
+      "status": "published",
+      "year": 2026,
+      "title": "Energy Partitioning and Damage Mitigation Efficiency of Uniform and Graded Aluminum Foam Sacrificial Claddings under Blast Loading",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Proceedings of the 20th International Symposium on the Interaction of the Effects of Munitions with Structures (ISIEMS 20), Nashville, Tennessee, USA",
+      "doi": "",
+      "related": [
+        "energy",
+        "nonuniform"
+      ]
+    },
+    {
+      "id": "fib-2026",
+      "type": "conference",
+      "status": "published",
+      "year": 2026,
+      "title": "Experimental Evaluation of UHPC Beams: Influence of Steel Fibers on Structural Performance and Cracking Behavior",
+      "authors": [
+        "Ola Wattad",
+        "Alex Brodsky",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Proceedings of the 7th fib Congress — Structural Concrete 2050: Towards Carbon Neutrality, AI Design, and Robotic Construction, Lisbon, Portugal",
+      "pages": "3525–3534",
+      "doi": "",
+      "related": [
+        "uhpc"
+      ]
+    },
+    {
+      "id": "mabs27-2025",
+      "type": "conference",
+      "status": "published",
+      "year": 2025,
+      "title": "A Simplified Decoupled Methodology for Predicting the Blast Response of Foam-Cladded Structures",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Proceedings of the 27th International Symposium on Military Aspects of Blast and Shock (MABS27), Colmar, France",
+      "doi": "",
+      "related": [
+        "decoupled"
+      ]
+    },
+    {
+      "id": "protect-2024",
+      "type": "conference",
+      "status": "published",
+      "year": 2025,
+      "title": "Performance Evaluation of Aluminum Foam-Cladded Structures Across a Broad Blast Load Spectrum: PI Diagrams Analysis",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Safeguarding Structural Resilience Under Extreme Events — Proceedings of PROTECT 2024, Lecture Notes in Civil Engineering, Springer",
+      "pages": "341–352",
+      "doi": "10.1007/978-3-031-92719-5_27",
+      "open_access": false,
+      "related": [
+        "pi"
+      ]
+    },
+    {
+      "id": "isiems19-2024",
+      "type": "conference",
+      "status": "published",
+      "year": 2024,
+      "title": "Heat Map-Based Evaluation of Aluminum Foam Cladding Performance for Structural Damage Mitigation over a Wide Load Spectrum",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Proceedings of the 19th International Symposium on Interaction of the Effects of Munitions with Structures (ISIEMS 19), Bonn, Germany",
+      "doi": "",
+      "related": [
+        "pi"
+      ]
+    },
+    {
+      "id": "icps6-2023",
+      "type": "conference",
+      "status": "published",
+      "year": 2023,
+      "title": "Dynamic Behavior of Structures with Energy Absorption Protection Layer under Blast Loads",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Proceedings of the 6th International Conference on Protective Structures (ICPS6), Auburn, Alabama, USA",
+      "doi": "",
+      "related": [
+        "coupled"
+      ]
+    },
+    {
+      "id": "iscm51-2023",
+      "type": "conference",
+      "status": "published",
+      "year": 2023,
+      "title": "Approaches for Modeling the Coupling between Compaction of Aluminum Foams and Protective Structures under Blast Loads",
+      "authors": [
+        "Ola Wattad",
+        "Hezi Y. Grisaro"
+      ],
+      "venue": "Proceedings of the 51st Israel Symposium on Computational Mechanics (ISCM-51), Haifa, Israel",
+      "doi": "",
+      "related": [
+        "coupled"
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "when": "Nov 30 – Dec 4, 2026",
+      "sort": "2026-11-30",
+      "event": "ISIEMS 20 — 20th International Symposium on the Interaction of the Effects of Munitions with Structures",
+      "title": "Energy Partitioning and Damage Mitigation Efficiency of Uniform and Graded Aluminum Foam Sacrificial Claddings under Blast Loading",
+      "where": "Nashville, Tennessee, USA",
+      "role": "First author · oral presentation",
+      "pub": "isiems20-2026"
+    },
+    {
+      "when": "June 15–19, 2026",
+      "sort": "2026-06-15",
+      "event": "7th fib Congress",
+      "title": "Experimental Evaluation of UHPC Beams: Influence of Steel Fibers on Structural Performance and Cracking Behavior",
+      "where": "Lisbon, Portugal",
+      "role": "First author · oral presentation",
+      "pub": "fib-2026"
+    },
+    {
+      "when": "Oct 5–10, 2025",
+      "sort": "2025-10-05",
+      "event": "MABS27 — 27th International Symposium on Military Aspects of Blast and Shock",
+      "title": "A Simplified Decoupled Methodology for Predicting the Blast Response of Foam-Cladded Structures",
+      "where": "Colmar, France",
+      "role": "First author · oral presentation",
+      "pub": "mabs27-2025"
+    },
+    {
+      "when": "Dec 9–13, 2024",
+      "sort": "2024-12-09",
+      "event": "ISIEMS 19 — 19th International Symposium on Interaction of the Effects of Munitions with Structures",
+      "title": "Heat Map-Based Evaluation of Aluminum Foam Cladding Performance for Structural Damage Mitigation over a Wide Load Spectrum",
+      "where": "Bonn, Germany",
+      "role": "First author · oral presentation",
+      "pub": "isiems19-2024"
+    },
+    {
+      "when": "Aug 13–16, 2024",
+      "sort": "2024-08-13",
+      "event": "PROTECT 2024 — 9th International Colloquium on Performance, Protection & Strengthening of Structures Under Extreme Loading & Events",
+      "title": "Performance Evaluation of Aluminum Foam-Cladded Structures Across a Broad Blast Load Spectrum: PI Diagrams Analysis",
+      "where": "Singapore",
+      "role": "First author · oral presentation",
+      "pub": "protect-2024"
+    },
+    {
+      "when": "May 2023",
+      "sort": "2023-05-14",
+      "event": "ICPS6 — 6th International Conference on Protective Structures",
+      "title": "Dynamic Behavior of Structures with Energy Absorption Protection Layer under Blast Loads",
+      "where": "Auburn, Alabama, USA",
+      "role": "First author · oral presentation",
+      "pub": "icps6-2023"
+    },
+    {
+      "when": "Mar 23, 2023",
+      "sort": "2023-03-23",
+      "event": "ISCM-51 — 51st Israel Symposium on Computational Mechanics",
+      "title": "Approaches for Modeling the Coupling between Compaction of Aluminum Foams and Protective Structures under Blast Loads",
+      "where": "Haifa, Israel",
+      "role": "Presenter · oral presentation",
+      "pub": "iscm51-2023"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Ariane de Rothschild Women Doctoral Program",
+      "year": "2024",
+      "by": "Edmond de Rothschild Foundation",
+      "text": "Scholarship for outstanding female PhD students, across fields of study, at research institutions in Israel."
+    },
+    {
+      "title": "Prof. Rachel Shalon Research Grant",
+      "year": "2025",
+      "by": "Faculty of Civil and Environmental Engineering, Technion",
+      "text": "Awarded for research in materials, performance and construction technology."
+    },
+    {
+      "title": "Research Publication Excellence Prize",
+      "year": "2026",
+      "by": "Faculty of Civil and Environmental Engineering, Technion",
+      "text": "For outstanding publications in Q1-ranked journals in civil and environmental engineering."
+    }
+  ],
+  "teaching": {
+    "since": 2021,
+    "role": "Teaching Assistant",
+    "institution": "Technion – Israel Institute of Technology",
+    "period": "2021 – present",
+    "responsibilities": "Course coordination, teaching and laboratory support, student guidance, examination preparation and assessment.",
+    "courses": [
+      "Strength of Materials",
+      "Introduction to Engineering Mechanics",
+      "Blast and Impact",
+      "Prestressed Concrete",
+      "Dynamics of Structures",
+      "Introduction to the Theory of Elasticity"
+    ],
+    "philosophy": "I try to teach structural mechanics so that each formulation stays tied to the physical behavior it describes. Students should see why an equation holds, which assumptions sit behind it, and how to test a result against engineering judgment. Computational examples and visualizations can make that connection visible, but they should follow the reasoning rather than replace it."
+  },
+  "news": [
+    {
+      "date": "2026-11-30",
+      "label": "Nov 30 – Dec 4, 2026",
+      "text": "Presented at ISIEMS 20 in Nashville, Tennessee, USA.",
+      "link": "#talks"
+    },
+    {
+      "date": "2026-07",
+      "label": "Jul 2026",
+      "text": "Book chapter “Sacrificial Claddings for Blast Protection” published in Fundamentals of Explosive Ordnance (CRC Press).",
+      "link": "#pub-crc-2026"
+    },
+    {
+      "date": "2026-06-15",
+      "label": "Jun 2026",
+      "text": "Presented UHPC beam experiments at the 7th fib Congress in Lisbon, Portugal.",
+      "link": "#talks"
+    },
+    {
+      "date": "2026-06",
+      "label": "Jun 2026",
+      "text": "Journal article on a simplified decoupled methodology published in the International Journal of Impact Engineering.",
+      "link": "#pub-ijie-2026"
+    },
+    {
+      "date": "2026-04",
+      "label": "Apr 2026",
+      "text": "Journal article on pressure–impulse analysis of foam claddings published in the Journal of Engineering Mechanics.",
+      "link": "#pub-jem-2026"
+    }
+  ],
+  "news_limit": 5
+}
